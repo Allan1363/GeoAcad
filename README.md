@@ -1,0 +1,2 @@
+# GeoAcad
+Training info 
